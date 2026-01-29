@@ -1,0 +1,11 @@
+Flask
+flask-cors
+numpy
+pandas
+scikit-learn
+tensorflow
+Pillow
+python-dotenv
+Flask-Bcrypt
+Flask-Login
+Flask-Session

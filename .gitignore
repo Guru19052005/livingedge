@@ -1,0 +1,13 @@
+# Ignore Python virtual environment
+backend/venv/
+__pycache__/
+*.pyc
+*.db
+
+# Ignore React dependencies
+frontend/node_modules/
+frontend/build/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
